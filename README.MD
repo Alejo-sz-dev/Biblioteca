@@ -36,7 +36,7 @@ El sistema maneja cuatro entidades:
 
 1. Clonar el repositorio:
    ```bash
-   git clone <URL-DEL-REPOSITORIO>
+   https://github.com/Alejo-sz-dev/Biblioteca.git
    cd biblioteca-backend
    ```
 
