@@ -33,7 +33,7 @@ public class EjemplarController {
     public Ejemplar crear(@PathVariable Long libroId, @RequestBody Ejemplar ejemplar) {
         return ejemplarService.crear(libroId, ejemplar);
     }
-    @DeleteMapping("/{}id")
+    @DeleteMapping("/{id}")
     public ResponseEntity<Void> eliminar(@PathVariable Long id) {
         ejemplarService.eliminar(id);
         return ResponseEntity.noContent().build();
